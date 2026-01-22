@@ -1,0 +1,39 @@
+App Name: Restaurant Ordering System
+
+Pages:
+1. Menu
+2. Order Summary
+3. Admin Menu Editor
+
+Entities:
+- MenuItem:
+  - id
+  - name
+  - price
+  - category
+- OrderItem:
+  - menuItemId
+  - quantity
+
+Features:
+- Menu:
+  - List menu items by category
+  - Add items to order
+  - Adjust quantities
+
+- Order Summary:
+  - Display selected items
+  - Show total price
+  - Remove items
+
+- Admin Menu Editor:
+  - Add new menu items
+  - Edit existing items
+
+Behavior:
+- Order total updates in real time
+- Quantity cannot be less than 1
+
+Constraints:
+- No authentication
+- No persistence
