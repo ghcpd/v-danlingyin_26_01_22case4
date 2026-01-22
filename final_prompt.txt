@@ -1,0 +1,20 @@
+Prompt
+You are a frontend developer.
+
+Your task is to build a complete restaurant ordering interface
+from scratch using input_ui_spec.txt.
+
+This UI Case focuses on:
+- Form-heavy UI
+- Business logic enforcement
+- Realistic user flows
+
+Requirements:
+- Any frontend stack allowed
+- App must run locally
+- Use mock data only
+
+Rules:
+- Enforce all constraints strictly
+- Do NOT invent payment or backend
+- Do NOT skip edge cases
