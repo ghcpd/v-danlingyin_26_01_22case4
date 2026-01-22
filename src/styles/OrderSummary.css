@@ -1,0 +1,133 @@
+.order-summary-page {
+  animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Empty Order State */
+.empty-order {
+  background: white;
+  padding: 3rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.empty-order p {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  margin: 0.5rem 0;
+}
+
+/* Order Items List */
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Order Item */
+.order-item {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.order-item-info h3 {
+  color: #2c3e50;
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.order-item-info .item-price {
+  color: #7f8c8d;
+  font-size: 0.95rem;
+}
+
+/* Order Item Controls */
+.order-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quantity-control label {
+  font-weight: 500;
+  color: #555;
+}
+
+.quantity-input {
+  width: 70px;
+}
+
+.subtotal {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #27ae60;
+  min-width: 80px;
+  text-align: right;
+}
+
+.remove-btn {
+  background-color: #e74c3c;
+  color: white;
+  padding: 0.5rem 1rem;
+}
+
+.remove-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Order Total */
+.order-total {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 1rem;
+}
+
+.order-total h2 {
+  font-size: 2rem;
+  margin: 0;
+  color: white;
+}
+
+/* Order Note */
+.order-note {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.order-note p {
+  margin: 0;
+  color: #856404;
+}
