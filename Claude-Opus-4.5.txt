@@ -1,0 +1,58 @@
+Claude-Opus-4.5  ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a complete restaurant ordering interface
+from scratch using input_ui_spec.txt.
+
+This UI Case focuses on:
+- Form-heavy UI
+- Business logic enforcement
+- Realistic user flows
+
+Requirements:
+- Any frontend stack allowed
+- App must run locally
+- Use mock data only
+
+Rules:
+- Enforce all constraints strictly
+- Do NOT invent payment or backend
+- Do NOT skip edge cases
+
+
+GitHub Copilot: I'll build a complete Restaurant Ordering System using React with Vite. Let me create the project structure with all the required pages and features. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/index.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/data/mockData.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/context/AppContext.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/components/Navigation.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/components/Notification.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/pages/MenuPage.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/pages/OrderSummaryPage.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/pages/AdminPage.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/Claude-Opus-4.5/restaurant-ordering/src/App.jsx)
+
+Now let me install dependencies and start the application: 
+
+Ran terminal command: cd "c:\Users\v-danlingyin\Documents\microsoft_projects_files\bugBash\26.1\1.22\case4\Claude-Opus-4.5\restaurant-ordering" ; npm install
+
+Ran terminal command: npm run dev
+
+Made changes.
