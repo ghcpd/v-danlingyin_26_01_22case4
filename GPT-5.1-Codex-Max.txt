@@ -1,0 +1,44 @@
+GPT-5.1-Codex-Max       ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a complete restaurant ordering interface
+from scratch using input_ui_spec.txt.
+
+This UI Case focuses on:
+- Form-heavy UI
+- Business logic enforcement
+- Realistic user flows
+
+Requirements:
+- Any frontend stack allowed
+- App must run locally
+- Use mock data only
+
+Rules:
+- Enforce all constraints strictly
+- Do NOT invent payment or backend
+- Do NOT skip edge cases
+
+
+GitHub Copilot: Optimizing tool selection...
+
+Read [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/GPT-5.1-Codex-Max)
+
+Created 4 todos
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.22/case4/GPT-5.1-Codex-Max/index.html)
+
+Completed: *Create base HTML/CSS/JS shell* (1/4)
+
+Built a single-page, mock-data Restaurant Ordering UI with menu browsing, order summary, and admin editing in index.html. Key points:
+- Menu by category filters; per-item quantity stepper with add-to-order; quantity coerced to min 1.
+- Order summary with inline +/- controls, remove, clear-all, and real-time total recalculation.
+- Admin menu editor to add or edit items (name, positive price, category), refreshes categories/menu and keeps order quantities while updating prices/names.
+- Modern styling, responsive two-column layout collapsing to single column on narrow screens.
+
+Next steps:
+1) Open index.html in a browser locally to verify flows end-to-end.
+2) Manually test edge cases: adjust quantities to 1, edit item that’s already in order (price change reflected), add new category, clear order.
+
+Made changes.
